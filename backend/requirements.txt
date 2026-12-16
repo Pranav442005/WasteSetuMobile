@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pymongo
+python-dotenv
+python-jose[cryptography]
+pwdlib[argon2]
+python-multipart
+groq
+
+reportlab>=4.0

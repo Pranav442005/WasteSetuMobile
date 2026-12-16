@@ -1,0 +1,33 @@
+name: waste_setu
+description: Household recycling marketplace
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.2
+  http_parser: ^4.0.2
+  flutter_secure_storage: ^9.2.2
+  image_picker: ^1.1.2
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+  geolocator: ^13.0.2
+  path_provider: ^2.1.5
+  share_plus: ^10.1.4
+  qr_flutter: ^4.1.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/logo.jpg
+dev_dependencies:
+  flutter_launcher_icons: ^0.14.4
+  flutter_lints: ^6.0.0
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/images/logo.jpg"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/images/logo.jpg"
